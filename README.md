@@ -1,6 +1,6 @@
 # @fimbul-works/futhark
 
-**Futhark** (Old Norse for *alphabet*) is a tiny, zero-dependency utility for encoding and decoding numbers and BigInts using configurable alphabets — bundling 15 built-in alphabets ranging from compact practical standards (Base-62, Base-58, Crockford Base-32) to historical scripts (Elder Futhark, Ogham, Glagolitic) and esoteric ciphers (I Ching, Braille, Zodiac).
+**Futhark** (Old Norse for *alphabet*) is a tiny, zero-dependency utility for encoding and decoding numbers, BigInts, byte buffers, and strings using configurable alphabets — bundling 15 built-in alphabets ranging from compact practical standards (Base-62, Base-58, Crockford Base-32) to historical scripts (Elder Futhark, Ogham, Glagolitic) and esoteric ciphers (I Ching, Braille, Zodiac).
 
 [![npm version](https://badge.fury.io/js/%40fimbul-works%2Ffuthark.svg)](https://www.npmjs.com/package/@fimbul-works/futhark)
 [![TypeScript](https://badges.frapsoft.com/typescript/code/typescript.svg?v=101)](https://github.com/microsoft/TypeScript)
@@ -8,8 +8,9 @@
 
 ## Features
 
-* **⚡ Ultra-lightweight & Tree-shakeable**: Pure arithmetic, zero dependencies — import only the alphabets you use.
+* **⚡ Ultra-lightweight & Tree-shakeable**: Pure arithmetic, zero dependencies — import only the alphabets and utilities you use.
 * **🔢 Number & BigInt Support**: Encode standard `number`s or arbitrary-precision `bigint`s (Snowflake IDs, UUIDs, hashes).
+* **💾 Buffer & String Encoding**: Encode and decode `Uint8Array` buffers and UTF-8 strings into any alphabet (lossless binary-to-text with leading zero preservation).
 * **🔤 Alphabet-agnostic**: Encode and decode with any custom ordered character set you define.
 * **📦 15 Built-in Alphabets**: Compact ID compressors, historical runes, and esoteric ciphers.
 * **🔁 Fully Reversible**: Lossless round-trips guaranteed.
@@ -50,6 +51,37 @@ decodeBigBase62("lYGhA16ahyf");          // 18446744073709551615n
 encodeFuthark(999);      // "ᚢᛒᛊ"
 decodeFuthark("ᚢᛒᛊ");    // 999
 ```
+
+### Buffers & Strings
+
+Encode arbitrary binary payloads (`Uint8Array`) or UTF-8 text strings into any alphabet using universal radix conversion (with lossless leading zero preservation):
+
+```typescript
+import {
+  encodeString,
+  decodeString,
+  encodeBuffer,
+  decodeBuffer,
+  FUTHARK_ALPHABET,
+  BASE58_ALPHABET,
+} from '@fimbul-works/futhark';
+
+// Secret messages & easter eggs in Elder Futhark runes
+const encoded = encodeString("This is a secret message", FUTHARK_ALPHABET);
+// "ᚲᚺᚢᛒᚱᚦᚾᚷᛃᛜᛃᚺᚢᛞᛃᛏᛉᚷᛁᚾᛜᚲᛚᛖᛏᚷᛞᛊᚨᛒᚾᛚᛜᛉᛗᚺᛒᚨᚨᚾᛇᚲ"
+
+decodeString(encoded, FUTHARK_ALPHABET);
+// "This is a secret message"
+
+// Binary buffers (lossless with leading zero preservation)
+const bytes = new Uint8Array([0x00, 0x00, 0xca, 0xfe, 0xba, 0xbe]);
+const encodedBytes = encodeBuffer(bytes, BASE58_ALPHABET);
+decodeBuffer(encodedBytes, BASE58_ALPHABET);
+// Uint8Array [0, 0, 202, 254, 186, 190]
+```
+
+> [!NOTE]
+> Buffer and string encoding uses arbitrary-precision `BigInt` under the hood ($O(n^2)$ time complexity). It is designed for tokens, IDs, hashes, keys, and text strings up to several kilobytes.
 
 ### Custom Alphabet
 

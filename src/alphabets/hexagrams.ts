@@ -1,7 +1,7 @@
-import { decodeBigInt } from "./decode-bigint.js";
-import { decodeNumber } from "./decode-number.js";
-import { encodeBigInt } from "./encode-bigint.js";
-import { encodeNumber } from "./encode-number.js";
+import { decodeBigInt } from "../decode-bigint.js";
+import { decodeNumber } from "../decode-number.js";
+import { encodeBigInt } from "../encode-bigint.js";
+import { encodeNumber } from "../encode-number.js";
 
 /** I Ching Hexagrams alphabet */
 export const HEXAGRAM_ALPHABET: string =

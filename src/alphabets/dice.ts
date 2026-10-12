@@ -1,7 +1,7 @@
-import { decodeBigInt } from "./decode-bigint.js";
-import { decodeNumber } from "./decode-number.js";
-import { encodeBigInt } from "./encode-bigint.js";
-import { encodeNumber } from "./encode-number.js";
+import { decodeBigInt } from "../decode-bigint.js";
+import { decodeNumber } from "../decode-number.js";
+import { encodeBigInt } from "../encode-bigint.js";
+import { encodeNumber } from "../encode-number.js";
 
 /** Dice face alphabet (1-6 pips) */
 export const DICE_ALPHABET: string = "⚀⚁⚂⚃⚄⚅";

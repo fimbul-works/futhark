@@ -1,7 +1,7 @@
-import { decodeBigInt } from "./decode-bigint.js";
-import { decodeNumber } from "./decode-number.js";
-import { encodeBigInt } from "./encode-bigint.js";
-import { encodeNumber } from "./encode-number.js";
+import { decodeBigInt } from "../decode-bigint.js";
+import { decodeNumber } from "../decode-number.js";
+import { encodeBigInt } from "../encode-bigint.js";
+import { encodeNumber } from "../encode-number.js";
 
 /** Crockford's Base-32 alphabet (excluding I, L, O, U) */
 export const CROCKFORD_BASE32_ALPHABET: string = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";

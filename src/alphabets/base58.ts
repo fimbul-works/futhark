@@ -1,7 +1,7 @@
-import { decodeBigInt } from "./decode-bigint.js";
-import { decodeNumber } from "./decode-number.js";
-import { encodeBigInt } from "./encode-bigint.js";
-import { encodeNumber } from "./encode-number.js";
+import { decodeBigInt } from "../decode-bigint.js";
+import { decodeNumber } from "../decode-number.js";
+import { encodeBigInt } from "../encode-bigint.js";
+import { encodeNumber } from "../encode-number.js";
 
 /** Base-58 alphabet (Bitcoin/IPFS standard, excluding 0, O, I, l) */
 export const BASE58_ALPHABET: string = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz";

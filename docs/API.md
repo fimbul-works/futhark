@@ -446,6 +446,35 @@ function decodeBigInt(str, alphabet): bigint;
 
 Decodes a BigInt from a specified alphabet string.
 
+If your aphabet contains special glyphs, like emojis,
+use [decodeBigIntFromGlyphs](#decodebigintfromglyphs) instead.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `str` | `string` | The alphabet-encoded string to decode. |
+| `alphabet` | `string` | The alphabet to use for decoding. |
+
+#### Returns
+
+`bigint`
+
+The decoded BigInt.
+
+***
+
+### decodeBigIntFromGlyphs()
+
+```ts
+function decodeBigIntFromGlyphs(str, alphabet): bigint;
+```
+
+Decodes a BigInt from a specified alphabet string.
+
+This function allows the alphabet to contain non-standard glyphs,
+like emojis.
+
 #### Parameters
 
 | Parameter | Type | Description |
@@ -593,6 +622,43 @@ The decoded number.
 
 ***
 
+### decodeBuffer()
+
+```ts
+function decodeBuffer(str, alphabet): Uint8Array;
+```
+
+Decodes a string back to a Uint8Array buffer using an arbitrary alphabet.
+
+Restores leading zero bytes encoded as instances of `alphabet[0]` (matching
+standard Base-X / Bitcoin Base58 conventions).
+
+Notice on Buffer Size & BigInt Limitations:
+Under the hood, this function converts the decoded characters into an arbitrary-precision `BigInt`.
+- Engine Limits: JavaScript engines enforce internal maximum sizes for `BigInt`
+  (e.g., V8 / Node.js limits BigInt to 1,073,741,823 bits (~128 MB), whereas Firefox
+  SpiderMonkey historically limits BigInt to 1,048,576 bits (~128 KB)). Exceeding the engine
+  limit will throw a `RangeError: Maximum BigInt size exceeded`.
+- Performance: Radix conversion using arbitrary-precision arithmetic has O(n²) time
+  complexity. It is optimal for UUIDs, cryptographic hashes/keys, tokens, and payloads
+  up to several kilobytes. For large multi-megabyte streams, fixed-block codecs (like Base-64)
+  are recommended.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `str` | `string` | The alphabet-encoded string to decode. |
+| `alphabet` | `string` | The alphabet to use for decoding. |
+
+#### Returns
+
+`Uint8Array`
+
+The decoded Uint8Array buffer.
+
+***
+
 ### decodeCrockfordBase32()
 
 ```ts
@@ -733,6 +799,35 @@ function decodeNumber(str, alphabet): number;
 
 Decodes a number from a specified alphabet string.
 
+If your aphabet contains special glyphs, like emojis,
+use [decodeNumberFromGlyphs](#decodenumberfromglyphs) instead.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `str` | `string` | The alphabet-encoded string to decode. |
+| `alphabet` | `string` | The alphabet to use for decoding. |
+
+#### Returns
+
+`number`
+
+The decoded number.
+
+***
+
+### decodeNumberFromGlyphs()
+
+```ts
+function decodeNumberFromGlyphs(str, alphabet): number;
+```
+
+Decodes a number from a specified alphabet string.
+
+This function allows the alphabet to contain non-standard glyphs,
+like emojis.
+
 #### Parameters
 
 | Parameter | Type | Description |
@@ -767,6 +862,31 @@ Decodes an Ogham string to a number.
 `number`
 
 The decoded number.
+
+***
+
+### decodeString()
+
+```ts
+function decodeString(encodedText, alphabet): string;
+```
+
+Decodes an encoded string into a string using an arbitrary alphabet.
+
+See [decodeBuffer](#decodebuffer) for more information.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `encodedText` | `string` | The encoded text to decode. |
+| `alphabet` | `string` | The alphabet to use for encoding. |
+
+#### Returns
+
+`string`
+
+The decoded text.
 
 ***
 
@@ -1152,6 +1272,35 @@ function encodeBigInt(num, alphabet): string;
 
 Encodes a BigInt using a specified alphabet string.
 
+If your aphabet contains special glyphs, like emojis,
+use [encodeBigIntWithGlyphs](#encodebigintwithglyphs) instead.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `num` | `bigint` | The BigInt to encode. |
+| `alphabet` | `string` | The alphabet to use for encoding. |
+
+#### Returns
+
+`string`
+
+The alphabet encoded string.
+
+***
+
+### encodeBigIntWithGlyphs()
+
+```ts
+function encodeBigIntWithGlyphs(num, alphabet): string;
+```
+
+Encodes a BigInt using a specified alphabet string.
+
+This function allows the alphabet to contain non-standard glyphs,
+like emojis.
+
 #### Parameters
 
 | Parameter | Type | Description |
@@ -1299,6 +1448,43 @@ The Braille encoded string.
 
 ***
 
+### encodeBuffer()
+
+```ts
+function encodeBuffer(buffer, alphabet): string;
+```
+
+Encodes a Uint8Array buffer into a string using an arbitrary alphabet.
+
+Preserves leading zero bytes by prefixing the encoded string with corresponding
+instances of `alphabet[0]` (matching standard Base-X / Bitcoin Base58 conventions).
+
+Notice on Buffer Size & BigInt Limitations:
+Under the hood, this function converts the buffer into an arbitrary-precision `BigInt`.
+- Engine Limits: JavaScript engines enforce internal maximum sizes for `BigInt`
+  (e.g., V8 / Node.js limits BigInt to 1,073,741,823 bits (~128 MB), whereas Firefox
+  SpiderMonkey historically limits BigInt to 1,048,576 bits (~128 KB)). Exceeding the engine
+  limit will throw a `RangeError: Maximum BigInt size exceeded`.
+- Performance: Radix conversion using arbitrary-precision arithmetic has O(n²) time
+  complexity. It is optimal for UUIDs, cryptographic hashes/keys, tokens, and payloads
+  up to several kilobytes. For large multi-megabyte streams, fixed-block codecs (like Base-64)
+  are recommended.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `buffer` | `Uint8Array` | The buffer to encode. |
+| `alphabet` | `string` | The alphabet to use for encoding. |
+
+#### Returns
+
+`string`
+
+The alphabet encoded string.
+
+***
+
 ### encodeCrockfordBase32()
 
 ```ts
@@ -1439,6 +1625,35 @@ function encodeNumber(num, alphabet): string;
 
 Encodes a number using a specified alphabet string.
 
+If your aphabet contains special glyphs, like emojis,
+use [encodeNumberWithGlyphs](#encodenumberwithglyphs) instead.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `num` | `number` | The number to encode. |
+| `alphabet` | `string` | The alphabet to use for encoding. |
+
+#### Returns
+
+`string`
+
+The alphabet encoded string.
+
+***
+
+### encodeNumberWithGlyphs()
+
+```ts
+function encodeNumberWithGlyphs(num, alphabet): string;
+```
+
+Encodes a number using a specified alphabet string.
+
+This function allows the alphabet to contain non-standard glyphs,
+like emojis.
+
 #### Parameters
 
 | Parameter | Type | Description |
@@ -1473,6 +1688,31 @@ Encodes a number to an Ogham string.
 `string`
 
 The Ogham encoded string.
+
+***
+
+### encodeString()
+
+```ts
+function encodeString(text, alphabet): string;
+```
+
+Encodes a string into an encoded string using an arbitrary alphabet.
+
+See [encodeBuffer](#encodebuffer) for more information.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `text` | `string` | The text to encode. |
+| `alphabet` | `string` | The alphabet to use for encoding. |
+
+#### Returns
+
+`string`
+
+The alphabet encoded string.
 
 ***
 

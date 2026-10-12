@@ -1,7 +1,7 @@
-import { decodeBigInt } from "./decode-bigint.js";
-import { decodeNumber } from "./decode-number.js";
-import { encodeBigInt } from "./encode-bigint.js";
-import { encodeNumber } from "./encode-number.js";
+import { decodeBigInt } from "../decode-bigint.js";
+import { decodeNumber } from "../decode-number.js";
+import { encodeBigInt } from "../encode-bigint.js";
+import { encodeNumber } from "../encode-number.js";
 
 /** Base-62 alphabet */
 export const BASE62_ALPHABET: string = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";

@@ -21,6 +21,7 @@ import {
   decodeBigGlagolitic,
   decodeBigHexagram,
   decodeBigInt,
+  decodeBigIntFromGlyphs,
   decodeBigOgham,
   decodeBigTrigram,
   decodeBigURLSafeBase64,
@@ -34,6 +35,7 @@ import {
   decodeGlagolitic,
   decodeHexagram,
   decodeNumber,
+  decodeNumberFromGlyphs,
   decodeOgham,
   decodeTrigram,
   decodeURLSafeBase64,
@@ -53,6 +55,7 @@ import {
   encodeBigGlagolitic,
   encodeBigHexagram,
   encodeBigInt,
+  encodeBigIntWithGlyphs,
   encodeBigOgham,
   encodeBigTrigram,
   encodeBigURLSafeBase64,
@@ -66,6 +69,7 @@ import {
   encodeGlagolitic,
   encodeHexagram,
   encodeNumber,
+  encodeNumberWithGlyphs,
   encodeOgham,
   encodeTrigram,
   encodeURLSafeBase64,
@@ -79,7 +83,7 @@ import {
   URL_SAFE_BASE64_ALPHABET,
   Z85_ALPHABET,
   ZODIAC_ALPHABET,
-} from "./index.js";
+} from "../index.js";
 
 const alphabets = [
   {
@@ -276,15 +280,15 @@ describe("Unicode surrogate pairs and grapheme clusters", () => {
   for (const { name, alphabet } of customAlphabets) {
     it(`should round-trip numbers with ${name}`, () => {
       for (const n of testNumbers) {
-        const encoded = encodeNumber(n, alphabet);
-        expect(decodeNumber(encoded, alphabet)).toBe(n);
+        const encoded = encodeNumberWithGlyphs(n, alphabet);
+        expect(decodeNumberFromGlyphs(encoded, alphabet)).toBe(n);
       }
     });
 
     it(`should round-trip BigInts with ${name}`, () => {
       for (const n of testBigInts) {
-        const encoded = encodeBigInt(n, alphabet);
-        expect(decodeBigInt(encoded, alphabet)).toBe(n);
+        const encoded = encodeBigIntWithGlyphs(n, alphabet);
+        expect(decodeBigIntFromGlyphs(encoded, alphabet)).toBe(n);
       }
     });
   }

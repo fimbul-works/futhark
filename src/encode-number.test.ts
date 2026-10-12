@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { BASE62_ALPHABET } from "./base62";
+import { BASE62_ALPHABET } from "./alphabets/base62";
 import { encodeNumber } from "./encode-number";
 
 describe("encodeNumber", () => {
