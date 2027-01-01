@@ -10,7 +10,7 @@ const BASE58_ALPHABET: string = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmno
 
 Base-58 alphabet (Bitcoin/IPFS standard, excluding 0, O, I, l)
 
-***
+---
 
 ### BASE62\_ALPHABET
 
@@ -20,7 +20,7 @@ const BASE62_ALPHABET: string = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJK
 
 Base-62 alphabet
 
-***
+---
 
 ### BASE64\_ALPHABET
 
@@ -30,7 +30,7 @@ const BASE64_ALPHABET: string = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJK
 
 Base-64 alphabet
 
-***
+---
 
 ### BRAILLE\_ALPHABET
 
@@ -40,7 +40,7 @@ const BRAILLE_ALPHABET: string = "⠀⠁⠂⠃⠄⠅⠆⠇⠈⠉⠊⠋⠌⠍⠎�
 
 Braille 6-dot patterns alphabet
 
-***
+---
 
 ### CROCKFORD\_BASE32\_ALPHABET
 
@@ -50,7 +50,7 @@ const CROCKFORD_BASE32_ALPHABET: string = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
 
 Crockford's Base-32 alphabet (excluding I, L, O, U)
 
-***
+---
 
 ### DICE\_ALPHABET
 
@@ -60,7 +60,7 @@ const DICE_ALPHABET: string = "⚀⚁⚂⚃⚄⚅";
 
 Dice face alphabet (1-6 pips)
 
-***
+---
 
 ### DNA\_ALPHABET
 
@@ -70,7 +70,7 @@ const DNA_ALPHABET: string = "ACGT";
 
 DNA nucleotide alphabet (Adenine, Cytosine, Guanine, Thymine)
 
-***
+---
 
 ### FUTHARK\_ALPHABET
 
@@ -80,7 +80,7 @@ const FUTHARK_ALPHABET: string = "ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉ�
 
 Futhark alphabet (canonical order)
 
-***
+---
 
 ### GLAGOLITIC\_ALPHABET
 
@@ -90,17 +90,18 @@ const GLAGOLITIC_ALPHABET: string = "ⰀⰁⰂⰃⰄⰅⰆⰇⰈⰊⰋⰌⰍⰎ�
 
 Glagolitic alphabet (canonical order)
 
-***
+---
 
 ### HEXAGRAM\_ALPHABET
 
 ```ts
-const HEXAGRAM_ALPHABET: string = "䷀䷁䷂䷃䷄䷅䷆䷇䷈䷉䷊䷋䷌䷍䷎䷏䷐䷑䷒䷓䷔䷕䷖䷗䷘䷙䷚䷛䷜䷝䷞䷟䷠䷡䷢䷣䷤䷥䷦䷧䷨䷩䷪䷫䷬䷭䷮䷯䷰䷱䷲䷳䷴䷵䷶䷷䷸䷹䷺䷻䷼䷽䷾䷿";
+const HEXAGRAM_ALPHABET: string =
+  "䷀䷁䷂䷃䷄䷅䷆䷇䷈䷉䷊䷋䷌䷍䷎䷏䷐䷑䷒䷓䷔䷕䷖䷗䷘䷙䷚䷛䷜䷝䷞䷟䷠䷡䷢䷣䷤䷥䷦䷧䷨䷩䷪䷫䷬䷭䷮䷯䷰䷱䷲䷳䷴䷵䷶䷷䷸䷹䷺䷻䷼䷽䷾䷿";
 ```
 
 I Ching Hexagrams alphabet
 
-***
+---
 
 ### OGHAM\_ALPHABET
 
@@ -110,7 +111,7 @@ const OGHAM_ALPHABET: string = "ᚁᚂᚃᚄᚅᚆᚇᚈᚉᚊᚋᚌᚍᚎᚏᚐ
 
 Ogham alphabet (canonical order)
 
-***
+---
 
 ### TRIGRAM\_ALPHABET
 
@@ -120,17 +121,18 @@ const TRIGRAM_ALPHABET: string = "☰☱☲☳☴☵☶☷";
 
 I Ching Trigrams alphabet
 
-***
+---
 
 ### URL\_SAFE\_BASE64\_ALPHABET
 
 ```ts
-const URL_SAFE_BASE64_ALPHABET: "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_" = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_";
+const URL_SAFE_BASE64_ALPHABET: "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_" =
+  "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_";
 ```
 
 URL-safe base-64 alphabet
 
-***
+---
 
 ### Z85\_ALPHABET
 
@@ -140,7 +142,7 @@ const Z85_ALPHABET: string = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMN
 
 Z85 (ZeroMQ Base-85) alphabet
 
-***
+---
 
 ### ZODIAC\_ALPHABET
 
@@ -162,9 +164,9 @@ Decodes a base-58 string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The base-58 string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The base-58 string to decode. |
 
 #### Returns
 
@@ -172,7 +174,7 @@ Decodes a base-58 string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeBase62()
 
@@ -184,9 +186,9 @@ Decodes a base-62 string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The base-62 string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The base-62 string to decode. |
 
 #### Returns
 
@@ -194,7 +196,7 @@ Decodes a base-62 string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeBase64()
 
@@ -206,9 +208,9 @@ Decodes a base-64 string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The base-64 string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The base-64 string to decode. |
 
 #### Returns
 
@@ -216,7 +218,7 @@ Decodes a base-64 string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeBigBase58()
 
@@ -228,9 +230,9 @@ Decodes a base-58 string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The base-58 string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The base-58 string to decode. |
 
 #### Returns
 
@@ -238,7 +240,7 @@ Decodes a base-58 string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigBase62()
 
@@ -250,9 +252,9 @@ Decodes a base-62 string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The base-62 string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The base-62 string to decode. |
 
 #### Returns
 
@@ -260,7 +262,7 @@ Decodes a base-62 string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigBase64()
 
@@ -272,9 +274,9 @@ Decodes a base-64 string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The base-64 string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The base-64 string to decode. |
 
 #### Returns
 
@@ -282,7 +284,7 @@ Decodes a base-64 string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigBraille()
 
@@ -294,9 +296,9 @@ Decodes a Braille string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Braille string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The Braille string to decode. |
 
 #### Returns
 
@@ -304,7 +306,7 @@ Decodes a Braille string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigCrockfordBase32()
 
@@ -316,9 +318,9 @@ Decodes a Crockford's Base-32 string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Crockford's Base-32 string to decode. |
+| Parameter | Type     | Description                               |
+| --------- | -------- | ----------------------------------------- |
+| `str`     | `string` | The Crockford's Base-32 string to decode. |
 
 #### Returns
 
@@ -326,7 +328,7 @@ Decodes a Crockford's Base-32 string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigDice()
 
@@ -338,9 +340,9 @@ Decodes a Dice string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Dice string to decode. |
+| Parameter | Type     | Description                |
+| --------- | -------- | -------------------------- |
+| `str`     | `string` | The Dice string to decode. |
 
 #### Returns
 
@@ -348,7 +350,7 @@ Decodes a Dice string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigDNA()
 
@@ -360,9 +362,9 @@ Decodes a DNA nucleotide sequence string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The DNA string to decode. |
+| Parameter | Type     | Description               |
+| --------- | -------- | ------------------------- |
+| `str`     | `string` | The DNA string to decode. |
 
 #### Returns
 
@@ -370,7 +372,7 @@ Decodes a DNA nucleotide sequence string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigFuthark()
 
@@ -382,9 +384,9 @@ Decodes a runic string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The runic string to decode. |
+| Parameter | Type     | Description                 |
+| --------- | -------- | --------------------------- |
+| `str`     | `string` | The runic string to decode. |
 
 #### Returns
 
@@ -392,7 +394,7 @@ Decodes a runic string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigGlagolitic()
 
@@ -404,9 +406,9 @@ Decodes a Glagolitic string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Glagolitic string to decode. |
+| Parameter | Type     | Description                      |
+| --------- | -------- | -------------------------------- |
+| `str`     | `string` | The Glagolitic string to decode. |
 
 #### Returns
 
@@ -414,7 +416,7 @@ Decodes a Glagolitic string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigHexagram()
 
@@ -426,9 +428,9 @@ Decodes an I Ching Hexagram string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Hexagram string to decode. |
+| Parameter | Type     | Description                    |
+| --------- | -------- | ------------------------------ |
+| `str`     | `string` | The Hexagram string to decode. |
 
 #### Returns
 
@@ -436,7 +438,7 @@ Decodes an I Ching Hexagram string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigInt()
 
@@ -451,10 +453,10 @@ use [decodeBigIntFromGlyphs](#decodebigintfromglyphs) instead.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The alphabet-encoded string to decode. |
-| `alphabet` | `string` | The alphabet to use for decoding. |
+| Parameter  | Type     | Description                            |
+| ---------- | -------- | -------------------------------------- |
+| `str`      | `string` | The alphabet-encoded string to decode. |
+| `alphabet` | `string` | The alphabet to use for decoding.      |
 
 #### Returns
 
@@ -462,7 +464,7 @@ use [decodeBigIntFromGlyphs](#decodebigintfromglyphs) instead.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigIntFromGlyphs()
 
@@ -477,10 +479,10 @@ like emojis.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The alphabet-encoded string to decode. |
-| `alphabet` | `string` | The alphabet to use for decoding. |
+| Parameter  | Type     | Description                            |
+| ---------- | -------- | -------------------------------------- |
+| `str`      | `string` | The alphabet-encoded string to decode. |
+| `alphabet` | `string` | The alphabet to use for decoding.      |
 
 #### Returns
 
@@ -488,7 +490,7 @@ like emojis.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigOgham()
 
@@ -500,9 +502,9 @@ Decodes an Ogham string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Ogham string to decode. |
+| Parameter | Type     | Description                 |
+| --------- | -------- | --------------------------- |
+| `str`     | `string` | The Ogham string to decode. |
 
 #### Returns
 
@@ -510,7 +512,7 @@ Decodes an Ogham string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigTrigram()
 
@@ -522,9 +524,9 @@ Decodes an I Ching Trigram string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Trigram string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The Trigram string to decode. |
 
 #### Returns
 
@@ -532,7 +534,7 @@ Decodes an I Ching Trigram string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigURLSafeBase64()
 
@@ -544,9 +546,9 @@ Decodes a URL-safe base-64 string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The URL-safe base-64 string to decode. |
+| Parameter | Type     | Description                            |
+| --------- | -------- | -------------------------------------- |
+| `str`     | `string` | The URL-safe base-64 string to decode. |
 
 #### Returns
 
@@ -554,7 +556,7 @@ Decodes a URL-safe base-64 string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigZ85()
 
@@ -566,9 +568,9 @@ Decodes a Z85 string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Z85 string to decode. |
+| Parameter | Type     | Description               |
+| --------- | -------- | ------------------------- |
+| `str`     | `string` | The Z85 string to decode. |
 
 #### Returns
 
@@ -576,7 +578,7 @@ Decodes a Z85 string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBigZodiac()
 
@@ -588,9 +590,9 @@ Decodes a Zodiac string to a BigInt.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Zodiac string to decode. |
+| Parameter | Type     | Description                  |
+| --------- | -------- | ---------------------------- |
+| `str`     | `string` | The Zodiac string to decode. |
 
 #### Returns
 
@@ -598,7 +600,7 @@ Decodes a Zodiac string to a BigInt.
 
 The decoded BigInt.
 
-***
+---
 
 ### decodeBraille()
 
@@ -610,9 +612,9 @@ Decodes a Braille string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Braille string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The Braille string to decode. |
 
 #### Returns
 
@@ -620,7 +622,7 @@ Decodes a Braille string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeBuffer()
 
@@ -635,6 +637,7 @@ standard Base-X / Bitcoin Base58 conventions).
 
 Notice on Buffer Size & BigInt Limitations:
 Under the hood, this function converts the decoded characters into an arbitrary-precision `BigInt`.
+
 - Engine Limits: JavaScript engines enforce internal maximum sizes for `BigInt`
   (e.g., V8 / Node.js limits BigInt to 1,073,741,823 bits (~128 MB), whereas Firefox
   SpiderMonkey historically limits BigInt to 1,048,576 bits (~128 KB)). Exceeding the engine
@@ -646,10 +649,10 @@ Under the hood, this function converts the decoded characters into an arbitrary-
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The alphabet-encoded string to decode. |
-| `alphabet` | `string` | The alphabet to use for decoding. |
+| Parameter  | Type     | Description                            |
+| ---------- | -------- | -------------------------------------- |
+| `str`      | `string` | The alphabet-encoded string to decode. |
+| `alphabet` | `string` | The alphabet to use for decoding.      |
 
 #### Returns
 
@@ -657,7 +660,7 @@ Under the hood, this function converts the decoded characters into an arbitrary-
 
 The decoded Uint8Array buffer.
 
-***
+---
 
 ### decodeCrockfordBase32()
 
@@ -669,9 +672,9 @@ Decodes a Crockford's Base-32 string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Crockford's Base-32 string to decode. |
+| Parameter | Type     | Description                               |
+| --------- | -------- | ----------------------------------------- |
+| `str`     | `string` | The Crockford's Base-32 string to decode. |
 
 #### Returns
 
@@ -679,7 +682,7 @@ Decodes a Crockford's Base-32 string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeDice()
 
@@ -691,9 +694,9 @@ Decodes a Dice string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Dice string to decode. |
+| Parameter | Type     | Description                |
+| --------- | -------- | -------------------------- |
+| `str`     | `string` | The Dice string to decode. |
 
 #### Returns
 
@@ -701,7 +704,7 @@ Decodes a Dice string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeDNA()
 
@@ -713,9 +716,9 @@ Decodes a DNA nucleotide sequence string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The DNA string to decode. |
+| Parameter | Type     | Description               |
+| --------- | -------- | ------------------------- |
+| `str`     | `string` | The DNA string to decode. |
 
 #### Returns
 
@@ -723,7 +726,7 @@ Decodes a DNA nucleotide sequence string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeFuthark()
 
@@ -735,9 +738,9 @@ Decodes a runic string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The base-62 string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The base-62 string to decode. |
 
 #### Returns
 
@@ -745,7 +748,7 @@ Decodes a runic string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeGlagolitic()
 
@@ -757,9 +760,9 @@ Decodes a Glagolitic string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Glagolitic string to decode. |
+| Parameter | Type     | Description                      |
+| --------- | -------- | -------------------------------- |
+| `str`     | `string` | The Glagolitic string to decode. |
 
 #### Returns
 
@@ -767,7 +770,7 @@ Decodes a Glagolitic string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeHexagram()
 
@@ -779,9 +782,9 @@ Decodes an I Ching Hexagram string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Hexagram string to decode. |
+| Parameter | Type     | Description                    |
+| --------- | -------- | ------------------------------ |
+| `str`     | `string` | The Hexagram string to decode. |
 
 #### Returns
 
@@ -789,7 +792,7 @@ Decodes an I Ching Hexagram string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeNumber()
 
@@ -804,10 +807,10 @@ use [decodeNumberFromGlyphs](#decodenumberfromglyphs) instead.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The alphabet-encoded string to decode. |
-| `alphabet` | `string` | The alphabet to use for decoding. |
+| Parameter  | Type     | Description                            |
+| ---------- | -------- | -------------------------------------- |
+| `str`      | `string` | The alphabet-encoded string to decode. |
+| `alphabet` | `string` | The alphabet to use for decoding.      |
 
 #### Returns
 
@@ -815,7 +818,7 @@ use [decodeNumberFromGlyphs](#decodenumberfromglyphs) instead.
 
 The decoded number.
 
-***
+---
 
 ### decodeNumberFromGlyphs()
 
@@ -830,10 +833,10 @@ like emojis.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The alphabet-encoded string to decode. |
-| `alphabet` | `string` | The alphabet to use for decoding. |
+| Parameter  | Type     | Description                            |
+| ---------- | -------- | -------------------------------------- |
+| `str`      | `string` | The alphabet-encoded string to decode. |
+| `alphabet` | `string` | The alphabet to use for decoding.      |
 
 #### Returns
 
@@ -841,7 +844,7 @@ like emojis.
 
 The decoded number.
 
-***
+---
 
 ### decodeOgham()
 
@@ -853,9 +856,9 @@ Decodes an Ogham string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Ogham string to decode. |
+| Parameter | Type     | Description                 |
+| --------- | -------- | --------------------------- |
+| `str`     | `string` | The Ogham string to decode. |
 
 #### Returns
 
@@ -863,7 +866,7 @@ Decodes an Ogham string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeString()
 
@@ -877,10 +880,10 @@ See [decodeBuffer](#decodebuffer) for more information.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `encodedText` | `string` | The encoded text to decode. |
-| `alphabet` | `string` | The alphabet to use for encoding. |
+| Parameter     | Type     | Description                       |
+| ------------- | -------- | --------------------------------- |
+| `encodedText` | `string` | The encoded text to decode.       |
+| `alphabet`    | `string` | The alphabet to use for encoding. |
 
 #### Returns
 
@@ -888,7 +891,7 @@ See [decodeBuffer](#decodebuffer) for more information.
 
 The decoded text.
 
-***
+---
 
 ### decodeTrigram()
 
@@ -900,9 +903,9 @@ Decodes an I Ching Trigram string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Trigram string to decode. |
+| Parameter | Type     | Description                   |
+| --------- | -------- | ----------------------------- |
+| `str`     | `string` | The Trigram string to decode. |
 
 #### Returns
 
@@ -910,7 +913,7 @@ Decodes an I Ching Trigram string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeURLSafeBase64()
 
@@ -922,9 +925,9 @@ Decodes a URL-safe base-64 string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The URL-safe base-64 string to decode. |
+| Parameter | Type     | Description                            |
+| --------- | -------- | -------------------------------------- |
+| `str`     | `string` | The URL-safe base-64 string to decode. |
 
 #### Returns
 
@@ -932,7 +935,7 @@ Decodes a URL-safe base-64 string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeZ85()
 
@@ -944,9 +947,9 @@ Decodes a Z85 string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Z85 string to decode. |
+| Parameter | Type     | Description               |
+| --------- | -------- | ------------------------- |
+| `str`     | `string` | The Z85 string to decode. |
 
 #### Returns
 
@@ -954,7 +957,7 @@ Decodes a Z85 string to a number.
 
 The decoded number.
 
-***
+---
 
 ### decodeZodiac()
 
@@ -966,9 +969,9 @@ Decodes a Zodiac string to a number.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `str` | `string` | The Zodiac string to decode. |
+| Parameter | Type     | Description                  |
+| --------- | -------- | ---------------------------- |
+| `str`     | `string` | The Zodiac string to decode. |
 
 #### Returns
 
@@ -976,7 +979,7 @@ Decodes a Zodiac string to a number.
 
 The decoded number.
 
-***
+---
 
 ### encodeBase58()
 
@@ -988,9 +991,9 @@ Encodes a number to a base-58 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -998,7 +1001,7 @@ Encodes a number to a base-58 string.
 
 The base-58 encoded string.
 
-***
+---
 
 ### encodeBase62()
 
@@ -1010,9 +1013,9 @@ Encodes a number to base-62 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1020,7 +1023,7 @@ Encodes a number to base-62 string.
 
 The base-62 encoded string.
 
-***
+---
 
 ### encodeBase64()
 
@@ -1032,9 +1035,9 @@ Encodes a number to base-64 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1042,7 +1045,7 @@ Encodes a number to base-64 string.
 
 The base-64 encoded string.
 
-***
+---
 
 ### encodeBigBase58()
 
@@ -1054,9 +1057,9 @@ Encodes a BigInt to a base-58 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1064,7 +1067,7 @@ Encodes a BigInt to a base-58 string.
 
 The base-58 encoded string.
 
-***
+---
 
 ### encodeBigBase62()
 
@@ -1076,9 +1079,9 @@ Encodes a BigInt to base-62 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1086,7 +1089,7 @@ Encodes a BigInt to base-62 string.
 
 The base-62 encoded string.
 
-***
+---
 
 ### encodeBigBase64()
 
@@ -1098,9 +1101,9 @@ Encodes a BigInt to base-64 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1108,7 +1111,7 @@ Encodes a BigInt to base-64 string.
 
 The base-64 encoded string.
 
-***
+---
 
 ### encodeBigBraille()
 
@@ -1120,9 +1123,9 @@ Encodes a BigInt to a Braille string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1130,7 +1133,7 @@ Encodes a BigInt to a Braille string.
 
 The Braille encoded string.
 
-***
+---
 
 ### encodeBigCrockfordBase32()
 
@@ -1142,9 +1145,9 @@ Encodes a BigInt to a Crockford's Base-32 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1152,7 +1155,7 @@ Encodes a BigInt to a Crockford's Base-32 string.
 
 The Crockford's Base-32 encoded string.
 
-***
+---
 
 ### encodeBigDice()
 
@@ -1164,9 +1167,9 @@ Encodes a BigInt to a Dice string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1174,7 +1177,7 @@ Encodes a BigInt to a Dice string.
 
 The Dice encoded string.
 
-***
+---
 
 ### encodeBigDNA()
 
@@ -1186,9 +1189,9 @@ Encodes a BigInt to a DNA nucleotide sequence string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1196,7 +1199,7 @@ Encodes a BigInt to a DNA nucleotide sequence string.
 
 The DNA encoded string.
 
-***
+---
 
 ### encodeBigFuthark()
 
@@ -1208,9 +1211,9 @@ Encodes a BigInt to a runic string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1218,7 +1221,7 @@ Encodes a BigInt to a runic string.
 
 The runic encoded string.
 
-***
+---
 
 ### encodeBigGlagolitic()
 
@@ -1230,9 +1233,9 @@ Encodes a BigInt to a Glagolitic string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1240,7 +1243,7 @@ Encodes a BigInt to a Glagolitic string.
 
 The Glagolitic encoded string.
 
-***
+---
 
 ### encodeBigHexagram()
 
@@ -1252,9 +1255,9 @@ Encodes a BigInt to an I Ching Hexagram string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1262,7 +1265,7 @@ Encodes a BigInt to an I Ching Hexagram string.
 
 The Hexagram encoded string.
 
-***
+---
 
 ### encodeBigInt()
 
@@ -1277,9 +1280,9 @@ use [encodeBigIntWithGlyphs](#encodebigintwithglyphs) instead.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter  | Type     | Description                       |
+| ---------- | -------- | --------------------------------- |
+| `num`      | `bigint` | The BigInt to encode.             |
 | `alphabet` | `string` | The alphabet to use for encoding. |
 
 #### Returns
@@ -1288,7 +1291,7 @@ use [encodeBigIntWithGlyphs](#encodebigintwithglyphs) instead.
 
 The alphabet encoded string.
 
-***
+---
 
 ### encodeBigIntWithGlyphs()
 
@@ -1303,9 +1306,9 @@ like emojis.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter  | Type     | Description                       |
+| ---------- | -------- | --------------------------------- |
+| `num`      | `bigint` | The BigInt to encode.             |
 | `alphabet` | `string` | The alphabet to use for encoding. |
 
 #### Returns
@@ -1314,7 +1317,7 @@ like emojis.
 
 The alphabet encoded string.
 
-***
+---
 
 ### encodeBigOgham()
 
@@ -1326,9 +1329,9 @@ Encodes a BigInt to an Ogham string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1336,7 +1339,7 @@ Encodes a BigInt to an Ogham string.
 
 The Ogham encoded string.
 
-***
+---
 
 ### encodeBigTrigram()
 
@@ -1348,9 +1351,9 @@ Encodes a BigInt to an I Ching Trigram string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1358,7 +1361,7 @@ Encodes a BigInt to an I Ching Trigram string.
 
 The Trigram encoded string.
 
-***
+---
 
 ### encodeBigURLSafeBase64()
 
@@ -1370,9 +1373,9 @@ Encodes a BigInt to an URL-safe base-64 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1380,7 +1383,7 @@ Encodes a BigInt to an URL-safe base-64 string.
 
 The URL-safe base-64 encoded string.
 
-***
+---
 
 ### encodeBigZ85()
 
@@ -1392,9 +1395,9 @@ Encodes a BigInt to a Z85 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1402,7 +1405,7 @@ Encodes a BigInt to a Z85 string.
 
 The Z85 encoded string.
 
-***
+---
 
 ### encodeBigZodiac()
 
@@ -1414,9 +1417,9 @@ Encodes a BigInt to a Zodiac string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `bigint` | The BigInt to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `bigint` | The BigInt to encode. |
 
 #### Returns
 
@@ -1424,7 +1427,7 @@ Encodes a BigInt to a Zodiac string.
 
 The Zodiac encoded string.
 
-***
+---
 
 ### encodeBraille()
 
@@ -1436,9 +1439,9 @@ Encodes a number to a Braille string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1446,7 +1449,7 @@ Encodes a number to a Braille string.
 
 The Braille encoded string.
 
-***
+---
 
 ### encodeBuffer()
 
@@ -1461,6 +1464,7 @@ instances of `alphabet[0]` (matching standard Base-X / Bitcoin Base58 convention
 
 Notice on Buffer Size & BigInt Limitations:
 Under the hood, this function converts the buffer into an arbitrary-precision `BigInt`.
+
 - Engine Limits: JavaScript engines enforce internal maximum sizes for `BigInt`
   (e.g., V8 / Node.js limits BigInt to 1,073,741,823 bits (~128 MB), whereas Firefox
   SpiderMonkey historically limits BigInt to 1,048,576 bits (~128 KB)). Exceeding the engine
@@ -1472,10 +1476,10 @@ Under the hood, this function converts the buffer into an arbitrary-precision `B
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `buffer` | `Uint8Array` | The buffer to encode. |
-| `alphabet` | `string` | The alphabet to use for encoding. |
+| Parameter  | Type         | Description                       |
+| ---------- | ------------ | --------------------------------- |
+| `buffer`   | `Uint8Array` | The buffer to encode.             |
+| `alphabet` | `string`     | The alphabet to use for encoding. |
 
 #### Returns
 
@@ -1483,7 +1487,7 @@ Under the hood, this function converts the buffer into an arbitrary-precision `B
 
 The alphabet encoded string.
 
-***
+---
 
 ### encodeCrockfordBase32()
 
@@ -1495,9 +1499,9 @@ Encodes a number to a Crockford's Base-32 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1505,7 +1509,7 @@ Encodes a number to a Crockford's Base-32 string.
 
 The Crockford's Base-32 encoded string.
 
-***
+---
 
 ### encodeDice()
 
@@ -1517,9 +1521,9 @@ Encodes a number to a Dice string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1527,7 +1531,7 @@ Encodes a number to a Dice string.
 
 The Dice encoded string.
 
-***
+---
 
 ### encodeDNA()
 
@@ -1539,9 +1543,9 @@ Encodes a number to a DNA nucleotide sequence string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1549,7 +1553,7 @@ Encodes a number to a DNA nucleotide sequence string.
 
 The DNA encoded string.
 
-***
+---
 
 ### encodeFuthark()
 
@@ -1561,9 +1565,9 @@ Encodes a number to a runic string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1571,7 +1575,7 @@ Encodes a number to a runic string.
 
 The runic encoded string.
 
-***
+---
 
 ### encodeGlagolitic()
 
@@ -1583,9 +1587,9 @@ Encodes a number to a Glagolitic string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1593,7 +1597,7 @@ Encodes a number to a Glagolitic string.
 
 The Glagolitic encoded string.
 
-***
+---
 
 ### encodeHexagram()
 
@@ -1605,9 +1609,9 @@ Encodes a number to an I Ching Hexagram string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1615,7 +1619,7 @@ Encodes a number to an I Ching Hexagram string.
 
 The Hexagram encoded string.
 
-***
+---
 
 ### encodeNumber()
 
@@ -1630,9 +1634,9 @@ use [encodeNumberWithGlyphs](#encodenumberwithglyphs) instead.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter  | Type     | Description                       |
+| ---------- | -------- | --------------------------------- |
+| `num`      | `number` | The number to encode.             |
 | `alphabet` | `string` | The alphabet to use for encoding. |
 
 #### Returns
@@ -1641,7 +1645,7 @@ use [encodeNumberWithGlyphs](#encodenumberwithglyphs) instead.
 
 The alphabet encoded string.
 
-***
+---
 
 ### encodeNumberWithGlyphs()
 
@@ -1656,9 +1660,9 @@ like emojis.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter  | Type     | Description                       |
+| ---------- | -------- | --------------------------------- |
+| `num`      | `number` | The number to encode.             |
 | `alphabet` | `string` | The alphabet to use for encoding. |
 
 #### Returns
@@ -1667,7 +1671,7 @@ like emojis.
 
 The alphabet encoded string.
 
-***
+---
 
 ### encodeOgham()
 
@@ -1679,9 +1683,9 @@ Encodes a number to an Ogham string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1689,7 +1693,7 @@ Encodes a number to an Ogham string.
 
 The Ogham encoded string.
 
-***
+---
 
 ### encodeString()
 
@@ -1703,9 +1707,9 @@ See [encodeBuffer](#encodebuffer) for more information.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `text` | `string` | The text to encode. |
+| Parameter  | Type     | Description                       |
+| ---------- | -------- | --------------------------------- |
+| `text`     | `string` | The text to encode.               |
 | `alphabet` | `string` | The alphabet to use for encoding. |
 
 #### Returns
@@ -1714,7 +1718,7 @@ See [encodeBuffer](#encodebuffer) for more information.
 
 The alphabet encoded string.
 
-***
+---
 
 ### encodeTrigram()
 
@@ -1726,9 +1730,9 @@ Encodes a number to an I Ching Trigram string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1736,7 +1740,7 @@ Encodes a number to an I Ching Trigram string.
 
 The Trigram encoded string.
 
-***
+---
 
 ### encodeURLSafeBase64()
 
@@ -1748,9 +1752,9 @@ Encodes a number to an URL-safe base-64 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1758,7 +1762,7 @@ Encodes a number to an URL-safe base-64 string.
 
 The URL-safe base-64 encoded string.
 
-***
+---
 
 ### encodeZ85()
 
@@ -1770,9 +1774,9 @@ Encodes a number to a Z85 string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 
@@ -1780,7 +1784,7 @@ Encodes a number to a Z85 string.
 
 The Z85 encoded string.
 
-***
+---
 
 ### encodeZodiac()
 
@@ -1792,9 +1796,9 @@ Encodes a number to a Zodiac string.
 
 #### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `num` | `number` | The number to encode. |
+| Parameter | Type     | Description           |
+| --------- | -------- | --------------------- |
+| `num`     | `number` | The number to encode. |
 
 #### Returns
 

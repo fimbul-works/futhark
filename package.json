@@ -1,7 +1,7 @@
 {
   "name": "@fimbul-works/futhark",
   "description": "Encode and decode numbers and Uint8Array buffers using custom and built-in alphabets, including Base-62, Base-58, Futhark runes, Ogham, Braille, and more.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "module",
   "private": false,
   "license": "MIT",
@@ -35,14 +35,14 @@
     "alphabet",
     "typescript"
   ],
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/esm/index.d.ts",
       "import": "./dist/esm/index.js",
-      "require": "./dist/cjs/index.cjs"
+      "require": "./dist/cjs/index.js"
     }
   },
   "files": [
@@ -67,13 +67,13 @@
     "prepublishOnly": "pnpm run build"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
+    "@biomejs/biome": "^2.6.12",
     "@fimbul-works/bundle-size": "^2.0.0",
-    "@types/node": "^25.8.0",
-    "tsdown": "^0.23.0",
+    "@types/node": "^26.6.12",
+    "tsdown": "^0.23.13",
     "typedoc": "^0.28.20",
-    "typedoc-plugin-markdown": "^4.13.1",
+    "typedoc-plugin-markdown": "^4.14.2",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   }
 }
